@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <title>bytexl 2 Balance display</title>
+        <style>
+            body{
+                background-color: #edefef;
+                font-family: Arial, sans-serif;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0;
+                padding: 0;
+            }
+            .card{
+                background-color: white;
+                padding: 30px;
+                border-radius: 12px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.120);
+                text-align: center;
+                width: 300px;
+            }
+            .balance{
+                color: green;
+                margin-bottom: 25px;
+                font-size: 30px;
+            }
+            .button{
+                width: 100%;
+                border-radius: 5px;
+                border: none;
+                padding: 12px;
+                margin-bottom: 15px;
+                cursor: pointer;
+                color: white;
+                font-size: 15px;
+            }
+            .deposit{
+                background-color: #28a745;
+            }
+            .withdraw{
+                background-color: rgb(224, 50, 50);
+            }
+            .button:active{
+                opacity: 0.83;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <div class="balance">$0</div>
+            <button class="button deposit">Deposit</button>
+            <button class="button withdraw">Withdraw</button>
+        </div>
+    </body>
+</html>
